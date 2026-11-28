@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-library.github.io/#repo-01_00_vol_01_ai_foundations)
+- [Statera Library Portal](https://statera-library.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # Statera Working Group — Physical AI Knowledge Initiative
 
 > **Repository Status: Manuscript Upload in Progress**  
@@ -253,10 +260,3 @@ https://hillslogis.com/
 *Connecting Physical Intelligence — From Edge to Collective Intelligence — For a Smarter Real World*
 
 **Many Robots · One Intelligence · A Smarter Tomorrow**
-
-<!-- PAI-SG-LINKS:BEGIN -->
-## Project Links / 프로젝트 링크
-
-- [Project Portal / 프로젝트 포털](https://statera-library.github.io/#repo-01_00_vol_01_ai_foundations)
-- [Statera Library Portal / Library 포털](https://statera-library.github.io/)
-<!-- PAI-SG-LINKS:END -->
